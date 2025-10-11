@@ -26,8 +26,8 @@ The open-source license **does not grant** rights for commercial use of these pa
 >
 > 开源许可证**未授予**这些专利技术的商业使用权。商业用途需要单独授权。
 
-**For details, please see:** [`LICENSE`](LICENSE) and [`PATENTS`](PATENTS)  
-**详情请参阅：** [`LICENSE`](LICENSE) 和 [`PATENTS`](PATENTS) 文件
+**For details, please see:** [`LICENSE`] and [`PATENT`]
+**详情请参阅：** [`LICENSE`] 和 [`PATENT`] 文件
 
 ---
 
