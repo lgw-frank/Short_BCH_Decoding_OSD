@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import time
-T1 = time.process_time()
+T1 = time.time()
 import os
 import numpy as np
 #np.set_printoptions(threshold=np.inf)
@@ -160,5 +160,5 @@ print((f"FER_list:{FER_list}"))
 with open(log_filename,'a+') as f:
   f.write(f"FER_list:{FER_list}")
 
-T2 =time.process_time()
+T2 =time.time()
 print('程序运行时间:%s秒' % (T2 - T1)) 

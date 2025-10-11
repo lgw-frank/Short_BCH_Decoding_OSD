@@ -89,7 +89,7 @@ def calculate_list_cross_entropy_ber(input_list,labels):
      
 
 def Testing_OSD(snr,selected_ds,restore_info,indicator_list,prefix_list,DIA):
-    start_time = time.process_time()
+    start_time = time.time()
     code = GL.get_map('code_parameters')
     order = GL.get_map('threshold_order')
     osd_instance = OSD_mod.osd(code)
@@ -147,11 +147,11 @@ def Testing_OSD(snr,selected_ds,restore_info,indicator_list,prefix_list,DIA):
             formatted_floats_ce = [" ".join(["{:.3f}".format(value) for value in average_loss_list])]
             formatted_floats_ber = [" ".join(["{:.3f}".format(value) for value in average_ber_list])]
             print(f'avr CE per itr:\n{formatted_floats_ce} \nBER:{formatted_floats_ber}')
-            T2 =time.process_time()
+            T2 =time.time()
             print(f'Running time:{T2 - start_time} seconds with mean time {(T2 - start_time)/actual_size:.4f}!')
         if i == num_counter-1 or fail_sum >= GL.get_map('termination_threshold'):
             break
-    T2 =time.process_time()
+    T2 =time.time()
     FER = round(fail_sum/actual_size,5)  
     average_size = round(complexity_sum/actual_size,4)
     wins_size = round(windows_sum/actual_size,4)
